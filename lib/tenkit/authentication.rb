@@ -23,7 +23,7 @@ module Tenkit
       end
 
       def payload(expires_in)
-        issued_at = Time.new.to_i
+        issued_at = Time.now.to_i
         expires_in ||= 600
 
         {
